@@ -1,0 +1,17 @@
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/Build/
+/*Build/
+/.vs/
+*.csproj
+*.sln
+*.log
+*.blend1
+__pycache__/
+/Pose*.png
+/RigPreview.bin
+/Assets/PfnnWalk.bytes
+/Assets/PfnnWalk.bytes.meta
